@@ -1,0 +1,15 @@
+[
+    {
+        "type": "customer",
+        "name": "yuvan",
+        "email": "kannank2006@gmail.com",
+        "phone": "9994724480"
+    },
+    {
+        "type": "premiumcustomer",
+        "name": "leo",
+        "phone": "1244124141",
+        "email": "dhas",
+        "points": 2
+    }
+]
